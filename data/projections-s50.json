@@ -2,7 +2,7 @@
   "season": 50,
   "round": 8,
   "round_in_progress": 0,
-  "updated_at": "2026-11-29T18:13:42.983445Z",
+  "updated_at": "2026-11-30T00:28:26.064328Z",
   "method": "Expected game points from live Lichess Classical ratings (Elo, +25 for White); completed games use actual results.",
   "fantasy_teams": [
     {
@@ -79,7 +79,7 @@
         {
           "handle": "TristanBrown17",
           "status": "lost",
-          "rating": 1924,
+          "rating": 1914,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -198,7 +198,7 @@
         {
           "handle": "M0r1",
           "status": "won",
-          "rating": 1984,
+          "rating": 1963,
           "decided_without_play": false,
           "expected_points": 1.0,
           "actual_result": 1.0,
@@ -615,7 +615,7 @@
         {
           "handle": "TristanBrown17",
           "status": "lost",
-          "rating": 1924,
+          "rating": 1914,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -1002,7 +1002,7 @@
         {
           "handle": "M0r1",
           "status": "won",
-          "rating": 1984,
+          "rating": 1963,
           "decided_without_play": false,
           "expected_points": 1.0,
           "actual_result": 1.0,
@@ -1017,7 +1017,7 @@
         {
           "handle": "TristanBrown17",
           "status": "lost",
-          "rating": 1924,
+          "rating": 1914,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -1404,7 +1404,7 @@
         {
           "handle": "M0r1",
           "status": "won",
-          "rating": 1984,
+          "rating": 1963,
           "decided_without_play": false,
           "expected_points": 1.0,
           "actual_result": 1.0,
@@ -1806,7 +1806,7 @@
         {
           "handle": "M0r1",
           "status": "won",
-          "rating": 1984,
+          "rating": 1963,
           "decided_without_play": false,
           "expected_points": 1.0,
           "actual_result": 1.0,
@@ -2580,7 +2580,7 @@
         {
           "handle": "Hanzo_19",
           "status": "won",
-          "rating": 2117,
+          "rating": 2111,
           "decided_without_play": false,
           "expected_points": 1.0,
           "actual_result": 1.0,
@@ -3042,7 +3042,7 @@
         {
           "handle": "Nubro",
           "status": "won",
-          "rating": 1721,
+          "rating": 1737,
           "decided_without_play": false,
           "expected_points": 1.0,
           "actual_result": 1.0,
@@ -3146,7 +3146,7 @@
         {
           "handle": "M0r1",
           "status": "won",
-          "rating": 1984,
+          "rating": 1963,
           "decided_without_play": false,
           "expected_points": 1.0,
           "actual_result": 1.0,
@@ -3950,7 +3950,7 @@
         {
           "handle": "M0r1",
           "status": "won",
-          "rating": 1984,
+          "rating": 1963,
           "decided_without_play": false,
           "expected_points": 1.0,
           "actual_result": 1.0,
@@ -3980,7 +3980,7 @@
         {
           "handle": "Nubro",
           "status": "won",
-          "rating": 1721,
+          "rating": 1737,
           "decided_without_play": false,
           "expected_points": 1.0,
           "actual_result": 1.0,
@@ -4352,7 +4352,7 @@
         {
           "handle": "M0r1",
           "status": "won",
-          "rating": 1984,
+          "rating": 1963,
           "decided_without_play": false,
           "expected_points": 1.0,
           "actual_result": 1.0,
@@ -4531,7 +4531,7 @@
         {
           "handle": "Hylpen",
           "status": "won",
-          "rating": 1594,
+          "rating": 1587,
           "decided_without_play": false,
           "expected_points": 1.0,
           "actual_result": 1.0,
@@ -4739,7 +4739,7 @@
         {
           "handle": "AlexGaul",
           "status": "lost",
-          "rating": 2068,
+          "rating": 2072,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -5007,7 +5007,7 @@
         {
           "handle": "AlexGaul",
           "status": "lost",
-          "rating": 2068,
+          "rating": 2072,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -5707,7 +5707,7 @@
         {
           "handle": "TristanBrown17",
           "status": "lost",
-          "rating": 1924,
+          "rating": 1914,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -6422,7 +6422,7 @@
         {
           "handle": "TimeFork",
           "status": "won",
-          "rating": 1411,
+          "rating": 1407,
           "decided_without_play": false,
           "expected_points": 1.0,
           "actual_result": 1.0,
@@ -6481,7 +6481,7 @@
         {
           "handle": "AlexGaul",
           "status": "lost",
-          "rating": 2068,
+          "rating": 2072,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -6913,7 +6913,7 @@
         {
           "handle": "TristanBrown17",
           "status": "lost",
-          "rating": 1924,
+          "rating": 1914,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -7181,7 +7181,7 @@
         {
           "handle": "TristanBrown17",
           "status": "lost",
-          "rating": 1924,
+          "rating": 1914,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -7449,7 +7449,7 @@
         {
           "handle": "TristanBrown17",
           "status": "lost",
-          "rating": 1924,
+          "rating": 1914,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -8119,7 +8119,7 @@
         {
           "handle": "TristanBrown17",
           "status": "lost",
-          "rating": 1924,
+          "rating": 1914,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -8268,7 +8268,7 @@
         {
           "handle": "Nubro",
           "status": "won",
-          "rating": 1721,
+          "rating": 1737,
           "decided_without_play": false,
           "expected_points": 1.0,
           "actual_result": 1.0,
