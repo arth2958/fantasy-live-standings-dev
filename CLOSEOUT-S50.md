@@ -8,7 +8,7 @@ All eight official round pairing pages and the current S50 entry sheet were read
 ## Changes to review
 - S50 page shows the proposed final podium while preserving full round drill-downs and existing data paths.
 - Hall of Fame adds preview-labelled first medals for the three finishers, reorders career totals, and retains the bot table unchanged. No bot finished in the overall top three.
-- Projection result parser treats a double forfeit as final with zero points for both players. The dev snapshot removes the phantom pending game and expected points for tomb85.
+- Both fantasy and league-detail projection result parsers treat a double forfeit as final with zero points for both players. The dev snapshot removes the phantom pending game and expected points for tomb85.
 
 ## Still required before production close-out
 1. Review phone and desktop preview and obtain Go.

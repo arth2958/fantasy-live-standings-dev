@@ -50,6 +50,8 @@ def pregame_ratings(game_ids):
     return cached
 def score(v):
     v=str(v or '').strip().lower()
+    # A double forfeit ends both sides without points.
+    if v in ('0f-0f','0-0'): return (0.0,0.0)
     if v in ('1-0','1x-0f','1','1.0'): return (1.0,0.0)
     if v in ('0-1','0f-1x','0'): return (0.0,1.0)
     if v in ('1/2-1/2','1/2z-1/2z','½-½','0.5-0.5','draw'): return (0.5,0.5)
