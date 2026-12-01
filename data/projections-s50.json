@@ -2,7 +2,7 @@
   "season": 50,
   "round": 8,
   "round_in_progress": 0,
-  "updated_at": "2026-11-30T22:22:20.107273Z",
+  "updated_at": "2026-11-30T23:39:46.549458Z",
   "method": "Expected game points from live Lichess Classical ratings (Elo, +25 for White); completed games use actual results.",
   "fantasy_teams": [
     {
@@ -2285,7 +2285,7 @@
     },
     {
       "owner": "Monocarp",
-      "name": "Monocarp’s team",
+      "name": "Monocarp\u2019s team",
       "actual_points": 33.0,
       "actual_round": 4.5,
       "projected_points": 33.0,
@@ -2357,7 +2357,7 @@
         {
           "handle": "Monocarp",
           "status": "won",
-          "rating": 1829,
+          "rating": 1824,
           "decided_without_play": false,
           "expected_points": 1.0,
           "actual_result": 1.0,
@@ -2687,7 +2687,7 @@
     },
     {
       "owner": "GoldenRetrieverChess",
-      "name": "Frank & George’s S50 Celebration Squad",
+      "name": "Frank & George\u2019s S50 Celebration Squad",
       "actual_points": 32.5,
       "actual_round": 6.0,
       "projected_points": 32.5,
@@ -6439,7 +6439,7 @@
     },
     {
       "owner": "gary0892",
-      "name": "gary0892’s team",
+      "name": "gary0892\u2019s team",
       "actual_points": 27.0,
       "actual_round": 2.5,
       "projected_points": 27.0,
@@ -7196,7 +7196,7 @@
         {
           "handle": "fireball100",
           "status": "lost",
-          "rating": 1711,
+          "rating": 1716,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -7782,9 +7782,9 @@
       "name": "50 reasons to give fantasy a try",
       "actual_points": 25.5,
       "actual_round": 3.0,
-      "projected_points": 25.514994726733757,
-      "projected_round": 3.0149947267337582,
-      "left": 1,
+      "projected_points": 25.5,
+      "projected_round": 3.0,
+      "left": 0,
       "in_progress": 0,
       "paired": 9,
       "roster": [
@@ -7805,13 +7805,13 @@
         },
         {
           "handle": "Alikadhim2",
-          "status": "pending",
+          "status": "lost",
           "rating": 1500,
-          "decided_without_play": false,
-          "expected_points": 0.01499472673375841,
-          "actual_result": null,
+          "decided_without_play": true,
+          "expected_points": 0.0,
+          "actual_result": 0.0,
           "round_points": 0.0,
-          "round_games": 0,
+          "round_games": 1,
           "game_url": null,
           "game_link_kind": null,
           "round_game": "8:alikadhim2:mrmatt96",
@@ -8583,7 +8583,7 @@
     },
     {
       "owner": "King12-life",
-      "name": "King12-life’s team",
+      "name": "King12-life\u2019s team",
       "actual_points": 21.5,
       "actual_round": 2.0,
       "projected_points": 21.5,
@@ -8884,7 +8884,7 @@
       "eligible": false
     },
     {
-      "name": "J’adoube-Al-Blunder",
+      "name": "J\u2019adoube-Al-Blunder",
       "projected": 6.0,
       "actual": 6.0,
       "paired": 8,
@@ -9228,7 +9228,7 @@
       "eligible": false
     },
     {
-      "name": "If anyone can refute it—don't show me",
+      "name": "If anyone can refute it\u2014don't show me",
       "projected": 2.0,
       "actual": 2.0,
       "paired": 8,
