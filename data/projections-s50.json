@@ -2,7 +2,7 @@
   "season": 50,
   "round": 8,
   "round_in_progress": 0,
-  "updated_at": "2026-12-04T07:17:02.035328Z",
+  "updated_at": "2026-12-04T16:05:49.492241Z",
   "method": "Expected game points from live Lichess Classical ratings (Elo, +25 for White); completed games use actual results.",
   "fantasy_teams": [
     {
@@ -1330,7 +1330,7 @@
         {
           "handle": "dama_x_rey",
           "status": "lost",
-          "rating": 1315,
+          "rating": 1330,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -3578,7 +3578,7 @@
         {
           "handle": "pykkis",
           "status": "lost",
-          "rating": 1718,
+          "rating": 1729,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -4248,7 +4248,7 @@
         {
           "handle": "pykkis",
           "status": "lost",
-          "rating": 1718,
+          "rating": 1729,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -8432,7 +8432,7 @@
         {
           "handle": "R0B-W",
           "status": "lost",
-          "rating": 1524,
+          "rating": 1509,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -8566,7 +8566,7 @@
         {
           "handle": "R0B-W",
           "status": "lost",
-          "rating": 1524,
+          "rating": 1509,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -8610,7 +8610,7 @@
         {
           "handle": "NaveenGeorge",
           "status": "lost",
-          "rating": 2058,
+          "rating": 2069,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
