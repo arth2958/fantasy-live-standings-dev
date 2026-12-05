@@ -2,7 +2,7 @@
   "season": 50,
   "round": 8,
   "round_in_progress": 0,
-  "updated_at": "2026-12-04T23:10:20.798811Z",
+  "updated_at": "2026-12-05T04:29:34.312498Z",
   "method": "Expected game points from live Lichess Classical ratings (Elo, +25 for White); completed games use actual results.",
   "fantasy_teams": [
     {
@@ -7896,7 +7896,7 @@
         {
           "handle": "K5KGC",
           "status": "lost",
-          "rating": 1391,
+          "rating": 1381,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
