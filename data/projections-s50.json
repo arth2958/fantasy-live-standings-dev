@@ -2,7 +2,7 @@
   "season": 50,
   "round": 8,
   "round_in_progress": 0,
-  "updated_at": "2026-12-07T23:46:33.459940Z",
+  "updated_at": "2026-12-08T08:40:32.683644Z",
   "method": "Expected game points from live Lichess Classical ratings (Elo, +25 for White); completed games use actual results.",
   "fantasy_teams": [
     {
@@ -1895,7 +1895,7 @@
         {
           "handle": "Mennonite",
           "status": "lost",
-          "rating": 2137,
+          "rating": 2144,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -3369,7 +3369,7 @@
         {
           "handle": "Mennonite",
           "status": "lost",
-          "rating": 2137,
+          "rating": 2144,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -5647,7 +5647,7 @@
         {
           "handle": "Mennonite",
           "status": "lost",
-          "rating": 2137,
+          "rating": 2144,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -7077,7 +7077,7 @@
         {
           "handle": "ChessisHard101",
           "status": "won",
-          "rating": 1593,
+          "rating": 1602,
           "decided_without_play": false,
           "expected_points": 1.0,
           "actual_result": 1.0,
@@ -7523,7 +7523,7 @@
         {
           "handle": "Mennonite",
           "status": "lost",
-          "rating": 2137,
+          "rating": 2144,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -7896,7 +7896,7 @@
         {
           "handle": "K5KGC",
           "status": "lost",
-          "rating": 1384,
+          "rating": 1391,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
