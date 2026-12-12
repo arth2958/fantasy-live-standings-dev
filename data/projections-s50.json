@@ -2,7 +2,7 @@
   "season": 50,
   "round": 8,
   "round_in_progress": 0,
-  "updated_at": "2026-12-11T17:59:20.826271Z",
+  "updated_at": "2026-12-12T09:24:37.708402Z",
   "method": "Expected game points from live Lichess Classical ratings (Elo, +25 for White); completed games use actual results.",
   "fantasy_teams": [
     {
@@ -1032,7 +1032,7 @@
         {
           "handle": "UpGoerFive",
           "status": "won",
-          "rating": 1820,
+          "rating": 1799,
           "decided_without_play": false,
           "expected_points": 1.0,
           "actual_result": 1.0,
@@ -1181,7 +1181,7 @@
         {
           "handle": "Gingersquirrelnuts",
           "status": "won",
-          "rating": 1742,
+          "rating": 1733,
           "decided_without_play": false,
           "expected_points": 1.0,
           "actual_result": 1.0,
@@ -2372,7 +2372,7 @@
         {
           "handle": "UpGoerFive",
           "status": "won",
-          "rating": 1820,
+          "rating": 1799,
           "decided_without_play": false,
           "expected_points": 1.0,
           "actual_result": 1.0,
@@ -2536,7 +2536,7 @@
         {
           "handle": "FranconianChess",
           "status": "lost",
-          "rating": 1504,
+          "rating": 1511,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -2655,7 +2655,7 @@
         {
           "handle": "PatrickVrielink",
           "status": "won",
-          "rating": 1724,
+          "rating": 1709,
           "decided_without_play": false,
           "expected_points": 1.0,
           "actual_result": 1.0,
@@ -2774,7 +2774,7 @@
         {
           "handle": "KamagayaJiji",
           "status": "won",
-          "rating": 1825,
+          "rating": 1841,
           "decided_without_play": false,
           "expected_points": 1.0,
           "actual_result": 1.0,
@@ -2982,7 +2982,7 @@
         {
           "handle": "Inter-temporal",
           "status": "won",
-          "rating": 2057,
+          "rating": 2052,
           "decided_without_play": false,
           "expected_points": 1.0,
           "actual_result": 1.0,
@@ -3310,7 +3310,7 @@
         {
           "handle": "KamagayaJiji",
           "status": "won",
-          "rating": 1825,
+          "rating": 1841,
           "decided_without_play": false,
           "expected_points": 1.0,
           "actual_result": 1.0,
@@ -3459,7 +3459,7 @@
         {
           "handle": "Gingersquirrelnuts",
           "status": "won",
-          "rating": 1742,
+          "rating": 1733,
           "decided_without_play": false,
           "expected_points": 1.0,
           "actual_result": 1.0,
@@ -4054,7 +4054,7 @@
         {
           "handle": "Inter-temporal",
           "status": "won",
-          "rating": 2057,
+          "rating": 2052,
           "decided_without_play": false,
           "expected_points": 1.0,
           "actual_result": 1.0,
@@ -4516,7 +4516,7 @@
         {
           "handle": "KamagayaJiji",
           "status": "won",
-          "rating": 1825,
+          "rating": 1841,
           "decided_without_play": false,
           "expected_points": 1.0,
           "actual_result": 1.0,
@@ -4918,7 +4918,7 @@
         {
           "handle": "Fischerforlife",
           "status": "lost",
-          "rating": 1740,
+          "rating": 1704,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -4992,7 +4992,7 @@
         {
           "handle": "Inter-temporal",
           "status": "won",
-          "rating": 2057,
+          "rating": 2052,
           "decided_without_play": false,
           "expected_points": 1.0,
           "actual_result": 1.0,
@@ -5186,7 +5186,7 @@
         {
           "handle": "KamagayaJiji",
           "status": "won",
-          "rating": 1825,
+          "rating": 1841,
           "decided_without_play": false,
           "expected_points": 1.0,
           "actual_result": 1.0,
@@ -5394,7 +5394,7 @@
         {
           "handle": "Inter-temporal",
           "status": "won",
-          "rating": 2057,
+          "rating": 2052,
           "decided_without_play": false,
           "expected_points": 1.0,
           "actual_result": 1.0,
@@ -6541,7 +6541,7 @@
         {
           "handle": "Masterpiece_KI",
           "status": "lost",
-          "rating": 1816,
+          "rating": 1837,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -7196,7 +7196,7 @@
         {
           "handle": "fireball100",
           "status": "lost",
-          "rating": 1716,
+          "rating": 1721,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -7330,7 +7330,7 @@
         {
           "handle": "Fischerforlife",
           "status": "lost",
-          "rating": 1740,
+          "rating": 1704,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -8208,7 +8208,7 @@
         {
           "handle": "Inter-temporal",
           "status": "won",
-          "rating": 2057,
+          "rating": 2052,
           "decided_without_play": false,
           "expected_points": 1.0,
           "actual_result": 1.0,
@@ -8372,7 +8372,7 @@
         {
           "handle": "BLang316",
           "status": "lost",
-          "rating": 1905,
+          "rating": 1911,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
