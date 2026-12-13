@@ -2,7 +2,7 @@
   "season": 50,
   "round": 8,
   "round_in_progress": 0,
-  "updated_at": "2026-12-13T01:30:08.929592Z",
+  "updated_at": "2026-12-13T14:58:39.912973Z",
   "method": "Expected game points from live Lichess Classical ratings (Elo, +25 for White); completed games use actual results.",
   "fantasy_teams": [
     {
@@ -34,7 +34,7 @@
         {
           "handle": "timothyha",
           "status": "won",
-          "rating": 2090,
+          "rating": 2085,
           "decided_without_play": true,
           "expected_points": 1.0,
           "actual_result": 1.0,
@@ -421,7 +421,7 @@
         {
           "handle": "Kayrosas",
           "status": "lost",
-          "rating": 2451,
+          "rating": 2461,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -1196,7 +1196,7 @@
         {
           "handle": "jcarmody",
           "status": "draw",
-          "rating": 1617,
+          "rating": 1629,
           "decided_without_play": false,
           "expected_points": 1.0,
           "actual_result": 1.0,
@@ -1449,7 +1449,7 @@
         {
           "handle": "Pineapplechiffoncake",
           "status": "lost",
-          "rating": 1651,
+          "rating": 1653,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -1583,7 +1583,7 @@
         {
           "handle": "Pineapplechiffoncake",
           "status": "lost",
-          "rating": 1651,
+          "rating": 1653,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -1851,7 +1851,7 @@
         {
           "handle": "Pineapplechiffoncake",
           "status": "lost",
-          "rating": 1651,
+          "rating": 1653,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -1925,7 +1925,7 @@
         {
           "handle": "berndwind",
           "status": "lost",
-          "rating": 2037,
+          "rating": 2034,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -2000,7 +2000,7 @@
         {
           "handle": "jcarmody",
           "status": "draw",
-          "rating": 1617,
+          "rating": 1629,
           "decided_without_play": false,
           "expected_points": 1.0,
           "actual_result": 1.0,
@@ -2059,7 +2059,7 @@
         {
           "handle": "berndwind",
           "status": "lost",
-          "rating": 2037,
+          "rating": 2034,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -2655,7 +2655,7 @@
         {
           "handle": "PatrickVrielink",
           "status": "won",
-          "rating": 1690,
+          "rating": 1694,
           "decided_without_play": false,
           "expected_points": 1.0,
           "actual_result": 1.0,
@@ -2967,7 +2967,7 @@
         {
           "handle": "Kayrosas",
           "status": "lost",
-          "rating": 2451,
+          "rating": 2461,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -3057,7 +3057,7 @@
         {
           "handle": "Pineapplechiffoncake",
           "status": "lost",
-          "rating": 1651,
+          "rating": 1653,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -3399,7 +3399,7 @@
         {
           "handle": "berndwind",
           "status": "lost",
-          "rating": 2037,
+          "rating": 2034,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -3533,7 +3533,7 @@
         {
           "handle": "berndwind",
           "status": "lost",
-          "rating": 2037,
+          "rating": 2034,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -3727,7 +3727,7 @@
         {
           "handle": "Pineapplechiffoncake",
           "status": "lost",
-          "rating": 1651,
+          "rating": 1653,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -4590,7 +4590,7 @@
         {
           "handle": "NameGoesInHere",
           "status": "draw",
-          "rating": 2089,
+          "rating": 2081,
           "decided_without_play": false,
           "expected_points": 0.5,
           "actual_result": 0.5,
@@ -5201,7 +5201,7 @@
         {
           "handle": "Pineapplechiffoncake",
           "status": "lost",
-          "rating": 1651,
+          "rating": 1653,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -5513,7 +5513,7 @@
         {
           "handle": "Kayrosas",
           "status": "lost",
-          "rating": 2451,
+          "rating": 2461,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -5737,7 +5737,7 @@
         {
           "handle": "Pineapplechiffoncake",
           "status": "lost",
-          "rating": 1651,
+          "rating": 1653,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -6020,7 +6020,7 @@
         {
           "handle": "jcarmody",
           "status": "draw",
-          "rating": 1617,
+          "rating": 1629,
           "decided_without_play": false,
           "expected_points": 1.0,
           "actual_result": 1.0,
@@ -6064,7 +6064,7 @@
         {
           "handle": "NameGoesInHere",
           "status": "draw",
-          "rating": 2089,
+          "rating": 2081,
           "decided_without_play": false,
           "expected_points": 0.5,
           "actual_result": 0.5,
@@ -6332,7 +6332,7 @@
         {
           "handle": "NameGoesInHere",
           "status": "draw",
-          "rating": 2089,
+          "rating": 2081,
           "decided_without_play": false,
           "expected_points": 0.5,
           "actual_result": 0.5,
@@ -6675,7 +6675,7 @@
         {
           "handle": "Pineapplechiffoncake",
           "status": "lost",
-          "rating": 1651,
+          "rating": 1653,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -6883,7 +6883,7 @@
         {
           "handle": "berndwind",
           "status": "lost",
-          "rating": 2037,
+          "rating": 2034,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -6943,7 +6943,7 @@
         {
           "handle": "Pineapplechiffoncake",
           "status": "lost",
-          "rating": 1651,
+          "rating": 1653,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -7270,7 +7270,7 @@
         {
           "handle": "NameGoesInHere",
           "status": "draw",
-          "rating": 2089,
+          "rating": 2081,
           "decided_without_play": false,
           "expected_points": 0.5,
           "actual_result": 0.5,
@@ -7538,7 +7538,7 @@
         {
           "handle": "NameGoesInHere",
           "status": "draw",
-          "rating": 2089,
+          "rating": 2081,
           "decided_without_play": false,
           "expected_points": 0.5,
           "actual_result": 0.5,
@@ -7628,7 +7628,7 @@
         {
           "handle": "jcarmody",
           "status": "draw",
-          "rating": 1617,
+          "rating": 1629,
           "decided_without_play": false,
           "expected_points": 1.0,
           "actual_result": 1.0,
@@ -7747,7 +7747,7 @@
         {
           "handle": "Pineapplechiffoncake",
           "status": "lost",
-          "rating": 1651,
+          "rating": 1653,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -8030,7 +8030,7 @@
         {
           "handle": "jcarmody",
           "status": "draw",
-          "rating": 1617,
+          "rating": 1629,
           "decided_without_play": false,
           "expected_points": 1.0,
           "actual_result": 1.0,
@@ -8283,7 +8283,7 @@
         {
           "handle": "Pineapplechiffoncake",
           "status": "lost",
-          "rating": 1651,
+          "rating": 1653,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -8357,7 +8357,7 @@
         {
           "handle": "berndwind",
           "status": "lost",
-          "rating": 2037,
+          "rating": 2034,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
