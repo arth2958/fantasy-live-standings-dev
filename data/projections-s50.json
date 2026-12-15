@@ -2,7 +2,7 @@
   "season": 50,
   "round": 8,
   "round_in_progress": 0,
-  "updated_at": "2026-12-14T23:19:29.361475Z",
+  "updated_at": "2026-12-15T16:52:41.214888Z",
   "method": "Expected game points from live Lichess Classical ratings (Elo, +25 for White); completed games use actual results.",
   "fantasy_teams": [
     {
@@ -243,7 +243,7 @@
         {
           "handle": "cham",
           "status": "lost",
-          "rating": 1636,
+          "rating": 1669,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -302,7 +302,7 @@
         {
           "handle": "EndgameAmateur42",
           "status": "lost",
-          "rating": 2124,
+          "rating": 2128,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -377,7 +377,7 @@
         {
           "handle": "cham",
           "status": "lost",
-          "rating": 1636,
+          "rating": 1669,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -645,7 +645,7 @@
         {
           "handle": "cham",
           "status": "lost",
-          "rating": 1636,
+          "rating": 1669,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -1047,7 +1047,7 @@
         {
           "handle": "cham",
           "status": "lost",
-          "rating": 1636,
+          "rating": 1669,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -1330,7 +1330,7 @@
         {
           "handle": "dama_x_rey",
           "status": "lost",
-          "rating": 1336,
+          "rating": 1346,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -2923,7 +2923,7 @@
         {
           "handle": "cham",
           "status": "lost",
-          "rating": 1636,
+          "rating": 1669,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -3325,7 +3325,7 @@
         {
           "handle": "cham",
           "status": "lost",
-          "rating": 1636,
+          "rating": 1669,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -6809,7 +6809,7 @@
         {
           "handle": "cham",
           "status": "lost",
-          "rating": 1636,
+          "rating": 1669,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -8744,7 +8744,7 @@
         {
           "handle": "EndgameAmateur42",
           "status": "lost",
-          "rating": 2124,
+          "rating": 2128,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
