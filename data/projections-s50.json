@@ -2,7 +2,7 @@
   "season": 50,
   "round": 8,
   "round_in_progress": 0,
-  "updated_at": "2026-12-18T22:29:35.944374Z",
+  "updated_at": "2026-12-19T01:37:44.633253Z",
   "method": "Expected game points from live Lichess Classical ratings (Elo, +25 for White); completed games use actual results.",
   "fantasy_teams": [
     {
@@ -2982,7 +2982,7 @@
         {
           "handle": "Inter-temporal",
           "status": "won",
-          "rating": 2052,
+          "rating": 2036,
           "decided_without_play": false,
           "expected_points": 1.0,
           "actual_result": 1.0,
@@ -4054,7 +4054,7 @@
         {
           "handle": "Inter-temporal",
           "status": "won",
-          "rating": 2052,
+          "rating": 2036,
           "decided_without_play": false,
           "expected_points": 1.0,
           "actual_result": 1.0,
@@ -4992,7 +4992,7 @@
         {
           "handle": "Inter-temporal",
           "status": "won",
-          "rating": 2052,
+          "rating": 2036,
           "decided_without_play": false,
           "expected_points": 1.0,
           "actual_result": 1.0,
@@ -5394,7 +5394,7 @@
         {
           "handle": "Inter-temporal",
           "status": "won",
-          "rating": 2052,
+          "rating": 2036,
           "decided_without_play": false,
           "expected_points": 1.0,
           "actual_result": 1.0,
@@ -6198,7 +6198,7 @@
         {
           "handle": "Maroczyy",
           "status": "draw",
-          "rating": 2060,
+          "rating": 2082,
           "decided_without_play": true,
           "expected_points": 0.5,
           "actual_result": 0.5,
@@ -8208,7 +8208,7 @@
         {
           "handle": "Inter-temporal",
           "status": "won",
-          "rating": 2052,
+          "rating": 2036,
           "decided_without_play": false,
           "expected_points": 1.0,
           "actual_result": 1.0,
