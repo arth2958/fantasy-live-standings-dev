@@ -2,7 +2,7 @@
   "season": 50,
   "round": 8,
   "round_in_progress": 0,
-  "updated_at": "2026-12-20T18:55:24.538762Z",
+  "updated_at": "2026-12-20T22:16:13.717599Z",
   "method": "Expected game points from live Lichess Classical ratings (Elo, +25 for White); completed games use actual results.",
   "fantasy_teams": [
     {
@@ -302,7 +302,7 @@
         {
           "handle": "EndgameAmateur42",
           "status": "lost",
-          "rating": 2142,
+          "rating": 2147,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -392,7 +392,7 @@
         {
           "handle": "nightsub",
           "status": "won",
-          "rating": 1587,
+          "rating": 1566,
           "decided_without_play": false,
           "expected_points": 1.0,
           "actual_result": 1.0,
@@ -1464,7 +1464,7 @@
         {
           "handle": "mongreltiger",
           "status": "lost",
-          "rating": 1526,
+          "rating": 1514,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -2268,7 +2268,7 @@
         {
           "handle": "mongreltiger",
           "status": "lost",
-          "rating": 1526,
+          "rating": 1514,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -2610,7 +2610,7 @@
         {
           "handle": "KirkD",
           "status": "won",
-          "rating": 1914,
+          "rating": 1923,
           "decided_without_play": false,
           "expected_points": 1.0,
           "actual_result": 1.0,
@@ -4412,7 +4412,7 @@
         {
           "handle": "nightsub",
           "status": "won",
-          "rating": 1587,
+          "rating": 1566,
           "decided_without_play": false,
           "expected_points": 1.0,
           "actual_result": 1.0,
@@ -4590,7 +4590,7 @@
         {
           "handle": "NameGoesInHere",
           "status": "draw",
-          "rating": 2080,
+          "rating": 2097,
           "decided_without_play": false,
           "expected_points": 0.5,
           "actual_result": 0.5,
@@ -4814,7 +4814,7 @@
         {
           "handle": "mongreltiger",
           "status": "lost",
-          "rating": 1526,
+          "rating": 1514,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -5216,7 +5216,7 @@
         {
           "handle": "mongreltiger",
           "status": "lost",
-          "rating": 1526,
+          "rating": 1514,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -5290,7 +5290,7 @@
         {
           "handle": "KirkD",
           "status": "won",
-          "rating": 1914,
+          "rating": 1923,
           "decided_without_play": false,
           "expected_points": 1.0,
           "actual_result": 1.0,
@@ -5484,7 +5484,7 @@
         {
           "handle": "mongreltiger",
           "status": "lost",
-          "rating": 1526,
+          "rating": 1514,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -5871,7 +5871,7 @@
         {
           "handle": "burner_account17",
           "status": "draw",
-          "rating": 1790,
+          "rating": 1787,
           "decided_without_play": true,
           "expected_points": 0.5,
           "actual_result": 0.5,
@@ -6064,7 +6064,7 @@
         {
           "handle": "NameGoesInHere",
           "status": "draw",
-          "rating": 2080,
+          "rating": 2097,
           "decided_without_play": false,
           "expected_points": 0.5,
           "actual_result": 0.5,
@@ -6332,7 +6332,7 @@
         {
           "handle": "NameGoesInHere",
           "status": "draw",
-          "rating": 2080,
+          "rating": 2097,
           "decided_without_play": false,
           "expected_points": 0.5,
           "actual_result": 0.5,
@@ -6690,7 +6690,7 @@
         {
           "handle": "mongreltiger",
           "status": "lost",
-          "rating": 1526,
+          "rating": 1514,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -6958,7 +6958,7 @@
         {
           "handle": "mongreltiger",
           "status": "lost",
-          "rating": 1526,
+          "rating": 1514,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -7226,7 +7226,7 @@
         {
           "handle": "mongreltiger",
           "status": "lost",
-          "rating": 1526,
+          "rating": 1514,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -7270,7 +7270,7 @@
         {
           "handle": "NameGoesInHere",
           "status": "draw",
-          "rating": 2080,
+          "rating": 2097,
           "decided_without_play": false,
           "expected_points": 0.5,
           "actual_result": 0.5,
@@ -7538,7 +7538,7 @@
         {
           "handle": "NameGoesInHere",
           "status": "draw",
-          "rating": 2080,
+          "rating": 2097,
           "decided_without_play": false,
           "expected_points": 0.5,
           "actual_result": 0.5,
@@ -7762,7 +7762,7 @@
         {
           "handle": "mongreltiger",
           "status": "lost",
-          "rating": 1526,
+          "rating": 1514,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -8744,7 +8744,7 @@
         {
           "handle": "EndgameAmateur42",
           "status": "lost",
-          "rating": 2142,
+          "rating": 2147,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
