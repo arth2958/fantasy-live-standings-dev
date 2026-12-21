@@ -2,7 +2,7 @@
   "season": 50,
   "round": 8,
   "round_in_progress": 0,
-  "updated_at": "2026-12-21T01:21:34.398559Z",
+  "updated_at": "2026-12-21T07:25:06.856132Z",
   "method": "Expected game points from live Lichess Classical ratings (Elo, +25 for White); completed games use actual results.",
   "fantasy_teams": [
     {
@@ -347,7 +347,7 @@
         {
           "handle": "gary0892",
           "status": "lost",
-          "rating": 1918,
+          "rating": 1929,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -526,7 +526,7 @@
         {
           "handle": "DavidSifre",
           "status": "lost",
-          "rating": 1575,
+          "rating": 1601,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -3474,7 +3474,7 @@
         {
           "handle": "DavidSifre",
           "status": "lost",
-          "rating": 1575,
+          "rating": 1601,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -3578,7 +3578,7 @@
         {
           "handle": "pykkis",
           "status": "lost",
-          "rating": 1717,
+          "rating": 1711,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -4248,7 +4248,7 @@
         {
           "handle": "pykkis",
           "status": "lost",
-          "rating": 1717,
+          "rating": 1711,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -5305,7 +5305,7 @@
         {
           "handle": "gary0892",
           "status": "lost",
-          "rating": 1918,
+          "rating": 1929,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -6511,7 +6511,7 @@
         {
           "handle": "gary0892",
           "status": "lost",
-          "rating": 1918,
+          "rating": 1929,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -8298,7 +8298,7 @@
         {
           "handle": "DavidSifre",
           "status": "lost",
-          "rating": 1575,
+          "rating": 1601,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
