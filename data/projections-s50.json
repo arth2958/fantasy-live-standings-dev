@@ -2,7 +2,7 @@
   "season": 50,
   "round": 8,
   "round_in_progress": 0,
-  "updated_at": "2026-12-22T04:23:20.716373Z",
+  "updated_at": "2026-12-22T18:27:27.814428Z",
   "method": "Expected game points from live Lichess Classical ratings (Elo, +25 for White); completed games use actual results.",
   "fantasy_teams": [
     {
@@ -302,7 +302,7 @@
         {
           "handle": "EndgameAmateur42",
           "status": "lost",
-          "rating": 2147,
+          "rating": 2139,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -1568,7 +1568,7 @@
         {
           "handle": "Acebulf",
           "status": "draw",
-          "rating": 1744,
+          "rating": 1761,
           "decided_without_play": false,
           "expected_points": 0.5,
           "actual_result": 0.5,
@@ -6422,7 +6422,7 @@
         {
           "handle": "TimeFork",
           "status": "won",
-          "rating": 1440,
+          "rating": 1462,
           "decided_without_play": false,
           "expected_points": 1.0,
           "actual_result": 1.0,
@@ -6928,7 +6928,7 @@
         {
           "handle": "Acebulf",
           "status": "draw",
-          "rating": 1744,
+          "rating": 1761,
           "decided_without_play": false,
           "expected_points": 0.5,
           "actual_result": 0.5,
@@ -7896,7 +7896,7 @@
         {
           "handle": "K5KGC",
           "status": "lost",
-          "rating": 1413,
+          "rating": 1407,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -8744,7 +8744,7 @@
         {
           "handle": "EndgameAmateur42",
           "status": "lost",
-          "rating": 2147,
+          "rating": 2139,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
