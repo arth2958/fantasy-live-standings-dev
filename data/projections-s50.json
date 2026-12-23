@@ -2,7 +2,7 @@
   "season": 50,
   "round": 8,
   "round_in_progress": 0,
-  "updated_at": "2026-12-22T23:30:05.271779Z",
+  "updated_at": "2026-12-23T03:36:53.936980Z",
   "method": "Expected game points from live Lichess Classical ratings (Elo, +25 for White); completed games use actual results.",
   "fantasy_teams": [
     {
@@ -1895,7 +1895,7 @@
         {
           "handle": "Mennonite",
           "status": "lost",
-          "rating": 2139,
+          "rating": 2135,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -1970,7 +1970,7 @@
         {
           "handle": "jfiras",
           "status": "lost",
-          "rating": 1820,
+          "rating": 1833,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -3369,7 +3369,7 @@
         {
           "handle": "Mennonite",
           "status": "lost",
-          "rating": 2139,
+          "rating": 2135,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -5647,7 +5647,7 @@
         {
           "handle": "Mennonite",
           "status": "lost",
-          "rating": 2139,
+          "rating": 2135,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -6794,7 +6794,7 @@
         {
           "handle": "jfiras",
           "status": "lost",
-          "rating": 1820,
+          "rating": 1833,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
@@ -7523,7 +7523,7 @@
         {
           "handle": "Mennonite",
           "status": "lost",
-          "rating": 2139,
+          "rating": 2135,
           "decided_without_play": false,
           "expected_points": 0.0,
           "actual_result": 0.0,
